@@ -1,0 +1,305 @@
+* {
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  margin: 0;
+  font-family: 'Raleway', Arial, sans-serif;
+  background-color: #828282;
+  color: #000;
+}
+
+/* header */
+header {
+  background-color: #1f1f2e;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+header img {
+  width: 250px;
+  margin-bottom: 15px;
+}
+
+header h1 {
+  margin: 10px 0 20px;
+  font-size: 2.3rem;
+}
+
+/* nav */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav li {
+  background-color: #9b1212;
+  border-radius: 20px;
+}
+
+nav a {
+  display: block;
+  padding: 10px 18px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 20px;
+}
+
+nav a:hover {
+  background-color: #363030;
+}
+
+nav li {
+  cursor: pointer;
+}
+
+/* main */ 
+main {
+  padding: 50px;
+  flex: 1;
+}
+
+.center-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+}
+
+/* articles homepage */
+.articles {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.articles article {
+  width: 30%;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.articles article img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* feature */
+.feature-highlight {
+  margin: 60px auto;
+  display: flex;
+  justify-content: center;
+}
+
+.feature-card-small {
+  width: 320px;
+  background-color: white;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  border: 2px solid #ddd;
+}
+
+.feature-card-small img {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.feature-link {
+  color: #000;              
+  text-decoration: none;   
+}
+
+.feature-link:hover h2 {
+  text-decoration: underline;
+}
+
+
+/* try matching */
+.like-section {
+  margin-top: 60px;
+  text-align: center;
+}
+
+#like-btn {
+  padding: 12px 24px;
+  background-color: #9b1212;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* people page */
+.people {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.person-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid #ddd;
+}
+
+.person-card:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.person-card img {
+  width: 110px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* music page */
+.feature-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid #ddd;
+}
+
+.feature-card img {
+  width: 110px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* signup page */
+.signup-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.signup-page h1 {
+  margin-bottom: 10px;
+}
+
+.signup-page p {
+  margin-bottom: 30px;
+}
+
+.signup-page form {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  text-align: left;
+}
+
+.signup-page form div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.signup-page label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.signup-page input,
+.signup-page textarea,
+.signup-page select {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+.signup-page .checkbox-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+/* button */
+.signup-page button {
+  width: 100%;
+  padding: 14px;
+  font-size: 1.1rem;
+  background-color: #9b1212;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.signup-page button:hover {
+  background-color: #000000;
+}
+
+/* reviews */
+.reviews {
+  display: flex;
+  gap: 20px;
+}
+
+.review-card {
+  width: 30%;
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* footer */
+footer {
+  background-color: #1f1f2e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
