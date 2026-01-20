@@ -1,5 +1,12 @@
 'use strict';
 
+if (typeof mockData === "undefined") {
+  throw new Error(
+    "mockData is not loaded. Make sure mockData.js is loaded before script.js."
+  );
+
+}
+
 console.log('script.js loaded');
 console.log('MockData length:', mockData.length);
 
@@ -127,5 +134,3 @@ if (matches.length === 0) {
     );
   }
 }
-
-
